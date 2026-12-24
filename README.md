@@ -7,5 +7,7 @@
   "address": {
     "city": "Galveston",
     "state": "TX"
+    "phone": "+251xxxx"
   }
 }
+ 
